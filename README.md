@@ -12,10 +12,10 @@
 
 Тема нашего приложения (из задания 3): Smart coffee
 
-Ссылка на файл Figma команды (тот же файл):https://www.figma.com/design/SsJrYrawgmING1crIG6tut/%D1%84%D0%B8%D0%B3%D0%BC%D0%B0-%D0%B1%D1%80%D0%B0%D1%82%D0%B0%D0%BD?node-id=27-2&t=c3hoaVgh9ASH9TkG-1
+Ссылка на файл Figma команды (тот же файл):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/SsJrYrawgmING1crIG6tut/%D1%84%D0%B8%D0%B3%D0%BC%D0%B0-%D0%B1%D1%80%D0%B0%D1%82%D0%B0%D0%BD?node-id=27-2&t=c3hoaVgh9ASH9TkG-1
 ```
 
 ## Где работаем
